@@ -1,0 +1,40 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #fafafa; color: #202020; font: 16px/1.65 system-ui,sans-serif; height: 100dvh; display: flex; flex-direction: column }
+header, strong, button, .api, #examples { display: flex; align-items: center; gap: 8px }
+header { padding: 17px 5%; border-bottom: 1px solid #e7e7e7; background: white }
+strong { font-size: 22px; letter-spacing: -1px; margin-right: auto }
+strong svg { width: 32px }
+.api, footer { color: #686868; font-size: 13px }
+#status::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #999; margin-right: 6px }
+button { cursor: pointer; font: inherit; font-size: 14px; background: white; color: inherit; border: 1px solid #ddd; padding: 9px 16px; border-radius: 24px }
+button:hover { background: #eee }
+button svg { width: 18px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; fill: none }
+#reset { margin-left: 16px; border-radius: 10px; padding: 7px 13px }
+main { width: min(800px,92%); margin: auto; flex: 1; min-height: 0; display: flex; flex-direction: column }
+section { flex: 1; overflow: auto; padding: 24px 4px }
+#welcome { text-align: center; align-content: safe center }
+.bot { width: 126px }
+h1 { font-size: clamp(26px,4vw,36px); letter-spacing: -.055em; margin: 14px 0 2px }
+#welcome p { color: #666; margin: 0; word-break: keep-all }
+#examples { justify-content: center; flex-wrap: wrap; margin-top: 30px }
+#chat p { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 85%; margin: 16px 0 28px }
+#chat .user { margin-left: auto; width: fit-content; background: #222; color: white; border-radius: 18px 18px 4px; padding: 10px 18px }
+.assistant::before { content: 'Chat Lab'; display: block; font-weight: bold; margin-bottom: 6px }
+form { border: 1px solid #d6d6d6; border-radius: 22px; padding: 17px; display: flex; align-items: flex-end; background: white; box-shadow: 0 5px 24px #00000009 }
+form:focus-within { border-color: #777 }
+textarea { flex: 1; min-width: 0; font: inherit; resize: none; border: none; outline: none }
+#send { background: #191919; color: white; border: none; border-radius: 50%; padding: 11px }
+#send svg { width: 22px }
+#send:disabled { background: #777; cursor: default }
+footer { text-align: center; padding: 12px 0 24px }
+@media(max-width: 580px) {
+  header { padding: 14px 3%; gap: 4px }
+  strong { font-size: 17px; gap: 3px }
+  strong svg { width: 23px }
+  #reset, .api, button { font-size: 12px; gap: 3px }
+  #reset { margin-left: 4px; padding: 6px }
+  #reset svg { display: none }
+  #examples { margin-top: 16px }
+  #welcome p { font-size: 14px }
+  footer { padding-bottom: 12px }
+}

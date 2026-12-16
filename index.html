@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat Lab · AI 챗봇</title>
+</head>
+<body>
+  <header>
+    <strong><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M3 11Q3 3 11 3H21Q29 3 29 11V19Q29 26 21 26H14L6 31V25Q3 23 3 19Z"/><path stroke="white" stroke-linecap="round" stroke-width="3" d="M12 13v4m8-4v4"/></svg>Chat Lab</strong>
+    <span class="api">API <span id="status" role="status">연결 미확인</span></span>
+    <button id="reset"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>대화 초기화</button>
+  </header>
+  <main>
+    <section id="welcome">
+      <svg class="bot" viewBox="0 0 132 106" aria-hidden="true">
+        <ellipse cx="66" cy="98" rx="32" ry="4" fill="#ddd"/>
+        <g transform="rotate(-7 66 51)" fill="#202020">
+          <path stroke="#202020" stroke-width="4" d="M66 16v17"/><circle cx="66" cy="13" r="6"/>
+          <rect x="17" y="45" width="98" height="23" rx="10"/>
+          <rect x="25" y="26" width="82" height="60" rx="24" stroke="#fafafa" stroke-width="3"/>
+          <rect x="36" y="39" width="60" height="32" rx="16" fill="white"/>
+          <path d="M53 51v8m26-8v8" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <path d="M111 4Q112 16 123 17Q112 18 111 30Q110 18 99 17Q110 16 111 4M16 24Q17 32 24 33Q17 34 16 42Q15 34 8 33Q15 32 16 24"/>
+      </svg>
+      <h1>무엇이 궁금하세요?</h1>
+      <p>질문을 보내면 핵심만 3~5문장으로 설명해 드려요.</p>
+      <div id="examples">
+        <button>API란 무엇인가요?</button>
+        <button>JSON 예시를 보여 주세요</button>
+        <button>Vite는 왜 쓰나요?</button>
+      </div>
+    </section>
+    <section id="chat" role="log" aria-label="대화 내용" hidden></section>
+    <form>
+      <textarea rows="2" placeholder="메시지를 입력하세요" aria-label="메시지" required></textarea>
+      <button id="send" aria-label="전송" disabled><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+    </form>
+    <footer>Enter로 전송 · Shift + Enter로 줄바꿈</footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
